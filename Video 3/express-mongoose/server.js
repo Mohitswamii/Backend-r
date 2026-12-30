@@ -1,0 +1,14 @@
+const express = require("express");
+const mongoose = require("mongoose");
+
+const app = express();
+
+app.use(express.json());
+
+app.get("/", (req, res) => {
+    res.send("Hello Express!");
+});
+
+app.listen(3000, () => {
+    console.log("Server is running on port 3000");
+});
